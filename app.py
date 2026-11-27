@@ -1,6 +1,9 @@
 import streamlit as st
 import pickle
 import string
+import nltk
+nltk.download('punkt',quiet=True)
+nltk.download('punkt_tab',quiet=True)
 from nltk.corpus import stopwords
 import nltk
 from nltk.stem.porter import PorterStemmer
